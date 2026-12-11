@@ -1,164 +1,213 @@
 <!DOCTYPE html>
-<html lang="jp">
+<html lang="ja">
 
 <head>
     <meta charset="UTF-8">
-    <title>AQUA LUMINA</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AQUA LUMINA | 海の世界へ</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Playfair+Display:wght@500;600&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
-    <header>
-        <h1>AQUA LUMINA</h1>
-
-        <nav>
-            <ul>
-                <li><a href="index.html">トップ</a></li>
-                <li><a href="exhibition.html">展示紹介</a></li>
-                <li><a href="event.html">イベント</a></li>
-                <li><a href="access.html">アクセス</a></li>
-            </ul>
-        </nav>
+    <!-- HEADER -->
+    <header id="header">
+        <div class="header-inner">
+            <h1 class="logo">
+                <a href="index.html">AQUA LUMINA</a>
+            </h1>
+            <nav id="nav">
+                <ul class="nav-list">
+                    <li><a href="#about">ABOUT</a></li>
+                    <li><a href="#creatures">CREATURES</a></li>
+                    <li><a href="#event">EVENT</a></li>
+                    <li><a href="#access">ACCESS</a></li>
+                </ul>
+            </nav>
+            <a href="#access" class="header-btn">VISIT US <span>↗</span></a>
+            <button id="menu-btn" aria-label="メニューを開く">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
     </header>
 
+    <!-- MAIN VISUAL -->
     <main>
         <section class="main-visual">
-            <div class="main-visual-text">
-                <p>WELCOME TO THE OCEAN</p>
-                <h2>海の世界へ、ようこそ。</h2>
-                <p>
-                    まだ知らない海の生き物たちに、
-                    出会う旅へ。
+            <div class="main-visual-bg"></div>
+            <div class="main-visual-content">
+                <p class="main-subtitle">DISCOVER THE BEAUTY OF THE OCEAN</p>
+                <h2>
+
+                    Dive into<br>
+
+                    the <span>Blue.</span>
+                </h2>
+                <p class="main-text">
+
+                    まだ知らない海の世界へ。<br>
+
+                    ここでしか出会えない生命の輝きを。
                 </p>
-                <a href="exhibition.html" class="btn">
-                    展示を見に行く
+                <a href="#about" class="main-link">
+
+                    EXPLORE MORE <span>↓</span>
                 </a>
             </div>
+            <p class="main-number">01 / 04</p>
+            <div class="scroll-text">SCROLL DOWN</div>
         </section>
 
-        <section class="news">
-            <h2>お知らせ</h2>
-
-            <ul>
-                <li>
-                    <time>2026.10.26</time>
-                    <span>秋の特別展示を開催中！</span>
-                </li>
-                <li>
-                    <time>2026.10.20</time>
-                    <span>営業時間のお知らせ</span>
-                </li>
-                <li>
-                    <time>2026.10.15</time>
-                    <span>新しい生き物が仲間入りしました</span>
-                </li>
-            </ul>
-        </section>
-
-        <section class="exhibition">
-            <h2>生き物たちの世界</h2>
-            <p>海の中に広がる、不思議で美しい世界を体験しよう。</p>
-
-            <div class="exhibition-list">
-                <div class="exhibition-item">
-                    <img src="img/クラゲの海.jpg" alt="クラゲの海">
-                    <h3>クラゲの海</h3>
-                    <p>色とりどりの魚たちが暮らす海。</p>
-                </div>
-
-                <div class="exhibition-item">
-                    <img src="img/マンタの泳ぐ海.jpg" alt="マンタの泳ぐ海">
-                    <h3>マンタの泳ぐ海</h3>
-                    <p>大きな翼を広げて泳ぐマンタの姿を観察</p>
-                </div>
-
-                <div class="exhibition-item">
-                    <img src="img/深海の世界.webp" alt="深海の世界">
-                    <h3>深海の世界</h3>
-                    <p>神秘的で不思議な深海生物との出会い</p>
-                </div>
+        <!-- ABOUT -->
+        <section id="about" class="about section">
+            <div class="section-title reveal">
+                <p class="en-title">ABOUT US</p>
+                <h2>海の魅力を、もっと近くに。</h2>
             </div>
-
-            <a href="exhibition.html" class="btn">展示紹介を見る</a>
-        </section>
-
-        <section class="event">
-            <h2>イベント情報</h2>
-            <p>水族館で特別な体験を楽しもう！</p>
-
-            <div class="event-content">
-                <img src="img/ナイトアクアリウム.jpg" alt="水族館のイベント">
-                <div>
-                    <h3>海の生き物をもっと知ろう</h3>
+            <div class="about-content reveal">
+                <div class="about-image">
+                    <img src="img/トップのトップ.jpg" alt="青く広がる海の世界">
+                </div>
+                <div class="about-text">
+                    <p class="about-number">01</p>
+                    <h3>Discover<br>the Ocean.</h3>
                     <p>
-                        生き物たちの不思議な生態を学べる
-                        特別なイベントを開催！
+
+                        海の中には、私たちがまだ知らない
+
+                        美しい世界が広がっています。
+
+                        色鮮やかな魚たちや、幻想的なクラゲ。
+
+                        AQUA LUMINAで、海の不思議と感動に出会いませんか？
                     </p>
-                    <a href="event.html" class="btn">イベント一覧を見る</a>
+                    <a href="#creatures" class="text-link">READ MORE ↗</a>
                 </div>
             </div>
         </section>
 
-        <section class="guide">
-            <h2>館内案内</h2>
-            <p>さまざまな海の世界を探検しよう。</p>
-
-            <div class="guide-list">
-                <div>
-                    <h3>海の生き物</h3>
-                    <p>色鮮やかな魚たちに出会う。</p>
+        <!-- CONCEPT -->
+        <section id="concept" class="concept">
+            <div class="concept-inner">
+                <div class="concept-heading">
+                    <p class="section-number">01 / CONCEPT</p>
+                    <h2>
+                        THE BEAUTY<br>
+                        OF THE OCEAN.
+                    </h2>
+                    <p class="concept-subtitle">
+                        海の美しさと、新しい発見を。
+                    </p>
                 </div>
-
-                <div>
-                    <h3>幻想的な世界</h3>
-                    <p>美しい光とクラゲに癒やされる。</p>
+                <div class="concept-content">
+                    <div class="concept-img">
+                        <img src="img/クラゲの海.jpg" alt="美しい海の世界">
+                    </div>
+                    <div class="concept-text">
+                        <p class="concept-label">
+                            DISCOVER A NEW WORLD
+                        </p>
+                        <h3>
+                            まだ知らない<br>
+                            海の世界へ。
+                        </h3>
+                        <p>
+                            広大な海の中には、たくさんの生命と
+                            神秘的な景色が広がっています。
+                            AQUA LUMINAでは、海の生き物たちの
+                            美しさや不思議を通して、
+                            新しい発見と感動をお届けします。
+                        </p>
+                        <a href="#creatures" class="concept-link">
+                            DISCOVER MORE
+                            <span>↗</span>
+                        </a>
+                    </div>
                 </div>
-
-                <div>
-                    <h3>海の不思議</h3>
-                    <p>海の生態系について学ぼう。</p>
+                <div class="concept-bottom">
+                    <p>THE OCEAN IS FULL OF WONDERS.</p>
+                    <span>01</span>
                 </div>
             </div>
         </section>
 
-        <section class="access">
-            <h2>アクセス</h2>
-            <p>AQUA LUMINAへのご来館はこちら。</p>
-
-            <div class="access-content">
-                <div>
-                    <h3>施設情報</h3>
-                    <p>住所：東京都〇〇区〇〇</p>
-                    <p>営業時間：10:00〜18:00</p>
-                    <p>休館日：毎週水曜日</p>
+        <!-- CREATURES -->
+        <section id="creatures" class="creatures section">
+            <div class="section-title reveal">
+                <p class="en-title">OUR CREATURES</p>
+                <h2>海に暮らす、個性豊かな仲間たち。</h2>
+            </div>
+            <div class="creature-list">
+                <div class="creature-card reveal">
+                    <img src="img/エキシビショントップ.jpg" alt="海の風景">
+                    <div class="creature-info">
+                        <p>01 / OCEAN</p>
+                        <h3>THE OCEAN</h3>
+                        <span>海の世界を知る</span>
+                    </div>
                 </div>
-
-                <div>
-                    <h3>交通案内</h3>
-                    <p>最寄り駅から徒歩約10分</p>
-                    <p>皆さまのご来館をお待ちしております。</p>
+                <div class="creature-card reveal">
+                    <img src="img/マンタの泳ぐ海.jpg" alt="水中の魚たち">
+                    <div class="creature-info">
+                        <p>02 / FISH</p>
+                        <h3>COLORFUL FISH</h3>
+                        <span>色鮮やかな魚たち</span>
+                    </div>
+                </div>
+                <div class="creature-card reveal">
+                    <img src="img/イベントのトップ.jpg" alt="幻想的な海の生き物">
+                    <div class="creature-info">
+                        <p>03 / LIFE</p>
+                        <h3>MARINE LIFE</h3>
+                        <span>不思議な海の生命</span>
+                    </div>
                 </div>
             </div>
+        </section>
 
-            <a href="access.html" class="btn">詳しいアクセスを見る</a>
+        <!-- EVENT -->
+        <section id="event" class="event section">
+            <div class="event-content reveal">
+                <p class="en-title">SPECIAL EXPERIENCE</p>
+                <h2>忘れられない、<br>海との出会い。</h2>
+                <p>
+
+                    いつもの日常から少し離れて、
+
+                    海の世界に包まれる特別な時間を。
+                </p>
+                <a href="#access" class="event-btn">DISCOVER MORE ↗</a>
+            </div>
+        </section>
+
+        <!-- ACCESS -->
+        <section id="access" class="access section">
+            <div class="section-title reveal">
+                <p class="en-title">ACCESS</p>
+                <h2>ご来館案内</h2>
+            </div>
+            <p class="access-text">
+
+                AQUA LUMINAで、特別な海の体験を。
+            </p>
+            <a href="#header" class="access-btn">BACK TO TOP ↑</a>
         </section>
     </main>
 
+    <!-- FOOTER -->
     <footer>
-        <p>AQUA LUMINA</p>
-        <p>海の世界へ、ようこそ。</p>
-
-        <nav>
-            <ul>
-                <li><a href="index.html">トップ</a></li>
-                <li><a href="exhibition.html">展示紹介</a></li>
-                <li><a href="event.html"></a>イベント</li>
-                <li><a href="access.html"></a>アクセス</li>
-            </ul>
-        </nav>
-
-         <p><small>&copy; 2026 AQUA LUMINA</small></p>
+        <h2>AQUA LUMINA</h2>
+        <p>DISCOVER THE BEAUTY OF THE OCEAN.</p>
+        <small>&copy; 2026 AQUA LUMINA</small>
     </footer>
+
+    <script src="js/script.js"></script>
 </body>
 
 </html>
